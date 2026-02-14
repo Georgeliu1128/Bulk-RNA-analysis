@@ -45,7 +45,7 @@ Cold exposure (cold1, cold2, cold3)
 ## Visualization Outputs
 1. PCA Plot
 Shows global sample relationships and separation by tissue/condition.
-PCA plot](figures/iBAT_PCA-1.png)
+![PCA plot](figures/iBAT_PCA-1.png)
 
 3. MA Plot
 Shows log2 fold change vs mean expression
