@@ -7,7 +7,7 @@ Table Of Contents \
 -[Pipeline Steps](#pipeline_steps) \
 -[Visualization Outputs](#visualization_outputs) \
 -[Pathway ananlysis by gsea](#Pathway_ananlysis_by_gsea) \
--[Citations](#citations) \
+-[Citations](#citations) 
 
 ## Introduction
 This repository contains a complete, reproducible bulk RNA‑seq workflow for mouse inguinal white adipose tissue (iWAT) and interscapular brown adipose tissue (iBAT). The dataset includes multiple biological conditions — control, knockout, and cold exposure — with replicates for each group.
