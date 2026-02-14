@@ -14,11 +14,11 @@ This repository contains a complete, reproducible bulk RNA‑seq workflow for mo
 
 The pipeline performs:
 
-Splice‑aware alignment with STAR
+Splice‑aware alignment with [STAR](scripts/RNAseq_STAR_worksheet.sh)
 
-Gene‑level quantification with featureCounts
+Gene‑level quantification with [featureCounts](scripts/featureCounts_Worksheet.sh)
 
-Differential expression with DESeq2
+Differential expression with [DESeq2](scripts/fc_DESeq2_all.r)
 
 Visualization: PCA, sample distance heatmap, volcano plots, and MA plots
 
@@ -45,19 +45,20 @@ Cold exposure (cold1, cold2, cold3)
 ## Visualization Outputs
 1. PCA Plot
 Shows global sample relationships and separation by tissue/condition.
+PCA plot](figures/iBAT_PCA-1.png)
 
-2. MA Plot
+3. MA Plot
 Shows log2 fold change vs mean expression
-
-3. Volcano Plot
+![MA plot](figures/iBAT_KO_vs_WT_room_MA.pdf_260211-1.png)
+4. Volcano Plot
 Highlights significantly up‑ and down‑regulated genes
-
-4. Heatmap
+![Volcano plot](figures/iBAT_KO_vs_WT_room_volcano.pdf_260211-1.png)
+5. Heatmap
 Shows the top 100 significant genes 
-
+![Heatmap](figures/iBAT_KO_vs_WT_room_heatmap_260212%20copy-1.png)
 ## Pathway ananlysis by gsea
 After identifying differentially expressed genes with DESeq2, the next step is to understand which biological pathways are activated or suppressed in iWAT and iBAT under different conditions (control, knockout, cold exposure).
-This pipeline uses GSEA (Gene Set Enrichment Analysis) to interpret transcriptome‑wide changes.
+This pipeline uses [GSEA](scripts/gsea_analysis_preranked.sh) (Gene Set Enrichment Analysis) to interpret transcriptome‑wide changes.
 GSEA is particularly useful for adipose tissue because it highlights coordinated changes in:
 Thermogenesis
 Mitochondrial metabolism
@@ -66,9 +67,9 @@ Beige adipocyte activation
 Inflammatory pathways
 UCP1‑related programs
 1.Preparing Ranked Gene Lists
-ranked the DEGs for gsea
+[ranked the DEGs for gsea](scripts/get_rnk_file.r)
 
-2.Running GSEA (GSEA‑CLI) with  MSigDB gene sets
+2.Running GSEA ([GSEA‑CLI](scripts/gsea_analysis_preranked.sh)) with  MSigDB gene sets
 Outputs include:
 
 NES (normalized enrichment score)
@@ -82,9 +83,9 @@ Leading‑edge gene subsets
 3. Visualizing GSEA Results
 Enrichment Plots
 Generated automatically by GSEA‑CLI.
-
+![Enrichment plot](figures/enplot_REACTOME_ADAPTIVE_IMMUNE_SYSTEM_47.png)
 NES Barplots (R)
-
+![Barplot](figures/pvalues_vs_nes_plot.png)
 
 ## Citations
 STAR
